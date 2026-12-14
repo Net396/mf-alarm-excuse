@@ -12,6 +12,7 @@ TEXT = (
 
 
 def main():
+    # One line, English, under the 200-character cap.
     assert "\n" not in TEXT and len(TEXT) <= 200, len(TEXT)
     out = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
